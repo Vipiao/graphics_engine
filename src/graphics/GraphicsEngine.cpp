@@ -72,7 +72,7 @@ GraphicsEngine::GraphicsEngine(
     //m_shadowRenderer->setupShadowMaps(8192, 8192, 3, {50.0, 200.0, 800.0});
     // Cascade radii and caster reach are both scene-scale metres: the radii bound
     // what each cascade shades, the reach how far off a caster may stand from it.
-    m_shadowRenderer->setupShadowMaps(4096, 4096, 3, {64.0, 512.0, 4096.0}, 10000.0);
+    m_shadowRenderer->setupShadowMaps(4096, 4096, 4, {8., 64.0, 512.0, 4096.0}, 10000.0);
     //m_shadowRenderer->setupShadowMaps(4096, 4096, 4, {27., 81.0, 243.0, 729.0});
     //m_shadowRenderer->setupShadowMaps(4096, 4096, 3, {50.0, 200.0, 800.0});
     //m_shadowRenderer->setupShadowMaps(2048, 2048, 3, {50.0, 200.0, 800.0});
