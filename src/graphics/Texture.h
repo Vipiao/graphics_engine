@@ -20,6 +20,8 @@ enum class TextureFormat { R16, RG16F, RGB8, RGB16F, RGBA8, RGBA16 };
 
 enum class TextureFilter { Nearest, Linear };
 
+enum class TextureWrap { Repeat, ClampToEdge };
+
 // The three things GL wants to describe one texel: how it is stored, how the
 // upload is laid out, and what type the upload holds.
 struct TextureLayout {
@@ -29,6 +31,8 @@ struct TextureLayout {
 };
 
 TextureLayout textureLayout(TextureFormat format);
+
+GLint textureWrapMode(TextureWrap wrap);
 
 /**
  * @brief One GL texture object, whatever shape it holds.

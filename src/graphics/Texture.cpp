@@ -16,6 +16,10 @@ TextureLayout textureLayout(TextureFormat format) {
     throw std::runtime_error("Texture: unknown format");
 }
 
+GLint textureWrapMode(TextureWrap wrap) {
+    return wrap == TextureWrap::Repeat ? GL_REPEAT : GL_CLAMP_TO_EDGE;
+}
+
 Texture::~Texture() {
     if (m_id != 0) glDeleteTextures(1, &m_id);
 }
